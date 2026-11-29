@@ -329,13 +329,47 @@ footer .acts button,.addown button,.rewrite,.menu>summary{min-height:44px}
   #print .sum .private{margin-top:16pt;padding-top:8pt;border-top:1px dashed #45968B}
   #print .sum footer{margin-top:18pt;font-family:Figtree,Helvetica,Arial,sans-serif;font-size:8pt;color:#5E5848}
 }
+.hero{margin-bottom:1rem}
+.hero .lede{font-family:var(--display);font-weight:800;font-size:1.45rem;line-height:1.3;margin:0 0 1rem;color:#1C4A45}
+.hero #skip{min-height:48px;margin:.2rem 0 .8rem}
+.privsmall{font-size:.85rem;color:#3C5F5A;margin:.2rem 0 0!important}
+.more-link{display:inline-block;margin:0 0 2.5rem;padding:.6rem 0;color:#237A72;font-weight:600;text-decoration:none}
+.more-link:hover{text-decoration:underline}
+.readmore{scroll-margin-top:1rem}
+.readmore .privpoints{border-top:0;padding-top:0;margin-top:.4rem}
+.news button[type=submit]{min-height:44px}
+.backup{margin:1.4rem 0 0!important;font-size:.9rem}
+.backup a{color:#237A72}
+.optin{background:#EDD2EB;color:#1C4A45;--danger:#8A2A1E;--ink:#1C4A45;--soft:#4A716C;--line:#D6B3D3;--accent:#237A72;--accent-ink:#FFFFFF;--prompt:#237A72}
+.optin p{margin:0 0 .9rem}
+.optin .optnote{display:flex;gap:.5rem;align-items:flex-start;background:#FFFFFF;border:1px solid #D6B3D3;border-radius:14px;padding:.65rem .8rem;font-size:.92rem;line-height:1.45}
+.optin .optnote strong{color:#237A72}
+.optin label{color:#1C4A45}
+.optin input[type=email]{width:100%;font:inherit;color:#1C4A45;background:#FFFFFF;border:1px solid #D6B3D3;border-radius:14px;padding:.55rem .8rem;margin:.3rem 0 .8rem;outline:none}
+.optin input[type=email]:focus{border-color:#237A72}
+.optin .check{display:flex;gap:.5rem;align-items:flex-start;margin-bottom:.8rem;font-weight:400}
+.optin #optBtn{min-height:44px}
+@media (prefers-color-scheme:dark){ .fcard.optin{background:#EDD2EB} .optin .nlmsg{color:#8A2A1E} .optin .nlmsg.ok{color:#4A716C} }
+@media (prefers-color-scheme:dark){ .more-link,.backup a{color:#EDD2EB} }
 </style>
 </head>
 <body>
 <main class="wrap">
-  <p class="privtop"><span aria-hidden="true">🔒</span> <span><strong>Private by design.</strong> Everything you write stays on this device. Nothing is sent to Soft Kink or anyone else.</span></p>
+  <p class="privtop"><span aria-hidden="true">🔒</span> <span><strong>Private by design.</strong> Everything you write stays on this device.</span></p>
   <h1>Soft Kink Scene Builder</h1>
   <section id="welcome" aria-label="Welcome">
+  <section class="begin hero" aria-label="Start">
+    <p class="lede">Turn a fantasy into a scene you’d actually like to try.</p>
+    <div class="picks">
+      <button type="button" class="pick" id="startDeep" data-goatcounter-click="start-why"><b>Start with your why</b><span>I know what I want to feel</span></button>
+      <button type="button" class="pick" id="startWhat" data-goatcounter-click="start-what"><b>Start with your what</b><span>I have a scene in mind</span></button>
+    </div>
+    <button type="button" class="primary" id="skip" data-goatcounter-click="continue-scene" hidden>Continue my scene</button>
+    <p class="timing"><strong>Essentials:</strong> about 15 minutes. Your progress is saved on this device.</p>
+  </section>
+  <a class="more-link" href="#more">Want to know more first? <span aria-hidden="true">↓</span></a>
+
+  <section id="more" class="readmore" aria-label="More about this tool">
   <div class="intro">
     <p class="ask"><strong>Erotic fantasies.</strong> Do you have them? How do you feel about them?</p>
     <p>They can be sources of inspiration, mirrors of our deepest longings. And they can feel scary, shameful and confusing too.</p>
@@ -346,33 +380,28 @@ footer .acts button,.addown button,.rewrite,.menu>summary{min-height:44px}
     <p class="sig">Pyt, Soft Kink</p>
   </div>
 
-  <section class="begin" aria-label="Before you begin">
-    <h2>Before you begin</h2>
-    <p>Subscribe to the Soft Kink newsletter. A few emails a year, and entirely optional.</p>
-    <form class="news" id="news" novalidate>
-      <label for="nlEmail">Your email <span class="opt">(optional)</span></label>
-      <input type="email" id="nlEmail" autocomplete="email" placeholder="you@example.com">
-      <label class="check"><input type="checkbox" id="nlConsent"> Yes, send me the Soft Kink newsletter. I can unsubscribe at any time.</label>
-      <p class="nlmsg" id="nlMsg" aria-live="polite"></p>
-    </form>
+  <section class="begin" aria-label="Details">
+    <h2>Why or what?</h2>
+    <p>Some people know the feeling they long for. Others have a scene in mind and aren’t sure why it pulls them. Both lead to the same place.</p>
+    <p class="timing"><strong>Essentials:</strong> about 15 minutes. <strong>With the extras:</strong> about 45 minutes. Skip what doesn’t speak to you. Your progress is saved on this device, so you can stop and come back.</p>
+    <h3>How your privacy works</h3>
     <ul class="privpoints" aria-label="How your privacy works">
       <li><b>Stays on this device</b><span>Your answers are saved only in this browser. I never see them.</span></li>
       <li><b>No account, no tracking</b><span>No login, and nothing you write is uploaded.</span></li>
       <li><b>You decide what leaves</b><span>Only a PDF you save or an email you send yourself.</span></li>
     </ul>
-    <h3>Then choose where to begin</h3>
-    <p>Some people know the feeling they long for. Others have a scene in mind and aren’t sure why it pulls them. Both lead to the same place.</p>
-    <div class="picks">
-      <button type="button" class="pick" id="startDeep" data-goatcounter-click="start-why"><b>Start with your why</b><span>I know what I want to feel</span></button>
-      <button type="button" class="pick" id="startWhat" data-goatcounter-click="start-what"><b>Start with your what</b><span>I have a scene in mind</span></button>
-    </div>
-    <p class="timing"><strong>Essentials:</strong> about 15 minutes. <strong>With the extras:</strong> about 45 minutes. Skip what doesn’t speak to you. Your progress is saved on this device.</p>
-    <button type="button" id="skip" data-goatcounter-click="continue-scene" hidden>Continue my scene</button>
+    <h3>Newsletter</h3>
+    <p>Subscribe to the Soft Kink newsletter. A few emails a year, and entirely optional.</p>
+    <form class="news" id="news" novalidate>
+      <label for="nlEmail">Your email</label>
+      <input type="email" id="nlEmail" autocomplete="email" placeholder="you@example.com">
+      <label class="check"><input type="checkbox" id="nlConsent"> Yes, send me the Soft Kink newsletter. I can unsubscribe at any time.</label>
+      <p class="nlmsg" id="nlMsg" aria-live="polite"></p>
+      <button type="submit" class="primary" data-goatcounter-click="newsletter-subscribe">Subscribe</button>
+    </form>
+    <p class="backup"><a href="#welcome">Back to the start <span aria-hidden="true">↑</span></a></p>
   </section>
-
-
-
-
+  </section>
   </section>
 
   <div id="app" hidden>
@@ -415,11 +444,23 @@ footer .acts button,.addown button,.rewrite,.menu>summary{min-height:44px}
         <div class="sendme" id="sendBox" hidden>
           <label for="sendEmail">Your email</label>
           <input type="email" id="sendEmail" autocomplete="email" placeholder="you@example.com">
-          <label class="check"><input type="checkbox" id="sendNews"> Also sign me up for the Soft Kink newsletter. I can unsubscribe at any time.</label>
           <button type="button" class="primary" id="sendBtn" data-goatcounter-click="email-send">Open in my email app</button>
           <p class="hint">Your email app opens with your scene written out, ready to send to yourself. Nothing passes through Soft Kink.</p>
           <p class="nlmsg" id="sendMsg" aria-live="polite"></p>
         </div>
+      </section>
+
+      <section class="fcard optin" aria-labelledby="optinH">
+        <h3 id="optinH">Stay in touch</h3>
+        <p>Want to hear about new tools, workshops and ideas for play? Leave your email and I’ll add you to the Soft Kink newsletter. A few emails a year.</p>
+        <p class="optnote"><span aria-hidden="true">🔒</span> <span><strong>Your email is only for the newsletter.</strong> It isn’t connected to your scene in any way. Your answers stay on this device, and I never see them.</span></p>
+        <form id="optForm" novalidate>
+          <label for="optEmail">Your email</label>
+          <input type="email" id="optEmail" autocomplete="email" placeholder="you@example.com">
+          <label class="check"><input type="checkbox" id="optConsent"> Yes, send me the Soft Kink newsletter. I can unsubscribe at any time.</label>
+          <button type="submit" class="primary" id="optBtn" data-goatcounter-click="newsletter-subscribe-finish">Subscribe</button>
+          <p class="nlmsg" id="optMsg" aria-live="polite"></p>
+        </form>
       </section>
 
       <section class="fcard support further" aria-labelledby="supportH">
@@ -1102,14 +1143,24 @@ footer .acts button,.addown button,.rewrite,.menu>summary{min-height:44px}
     if(!hasContent(cur)){ msg.textContent="Write something first."; return; }
     commit();
     let note="Your email app should open with your scene.";
-    if($("sendNews").checked){
-      if(NEWSLETTER.action){ const r=await postNews(email); track(r.result==="error"?"newsletter-error":"newsletter-signup-email"); if(r.detail) console.warn("Newsletter signup:",r.result,r.detail); note+=" Newsletter: "+newsText(r); }
-      else note+=" (The newsletter signup isn’t connected yet.)";
-    }
     const subject="My scene: "+(cur.name||"Soft Kink Scene Builder");
     location.href=`mailto:${encodeURIComponent(email)}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(summaryText(cur))}`;
     msg.className="nlmsg ok"; msg.textContent=note;
   };
+  // newsletter opt-in on the results page: only the email goes to Kit, never any answers
+  $("optForm").addEventListener("submit",async e=>{
+    e.preventDefault();
+    const msg=$("optMsg"), email=$("optEmail").value.trim(), btn=$("optBtn");
+    msg.className="nlmsg";
+    if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)){ msg.textContent="Please enter a valid email address."; $("optEmail").focus(); return; }
+    if(!$("optConsent").checked){ msg.textContent="Please tick the box to confirm you’d like the newsletter."; return; }
+    btn.disabled=true; msg.className="nlmsg ok"; msg.textContent="Signing you up…";
+    const r=await postNews(email); btn.disabled=false;
+    track(r.result==="error"?"newsletter-error":"newsletter-signup-finish");
+    if(r.detail) console.warn("Newsletter signup:",r.result,r.detail);
+    msg.className="nlmsg"+(r.result==="ok"?" ok":""); msg.textContent=newsText(r);
+    if(r.result==="ok"){ $("optEmail").value=""; $("optConsent").checked=false; }
+  });
   // Soft Kink newsletter on Kit (form 9542106). Kit sends its own confirmation email (double opt-in).
   const NEWSLETTER={action:"https://app.kit.com/forms/9542106/subscriptions", emailField:"email_address", hidden:{},
     fallbackUrl:""};  // Kit's hosted page for the same form; opened if the browser blocks the signup
@@ -1141,8 +1192,7 @@ footer .acts button,.addown button,.rewrite,.menu>summary{min-height:44px}
   let startWhatFirst=false;
   $("startDeep").onclick=()=>{ startWhatFirst=false; startWith(false); };
   $("startWhat").onclick=()=>{ startWhatFirst=true; startWith(false); };
-  $("news").addEventListener("submit",e=>{ e.preventDefault(); });
-  $("news").addEventListener("_unused",e=>{
+  $("news").addEventListener("submit",e=>{
     e.preventDefault();
     const msg=$("nlMsg"), email=$("nlEmail").value.trim();
     msg.className="nlmsg";
